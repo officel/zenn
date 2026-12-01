@@ -30,24 +30,24 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/jdx/jactionlint
-    rev: 72c00452809bcca05b8bc12acdcf15dd7a9c1c5e  # frozen: v2.6.0
+    rev: 1342457921f4894b882889c5beaa42ff39d417e4  # frozen: v2.7.0
     hooks:
       - id: jactionlint
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 06a39750ec31860bb44f2acf67182c40016cd1e7  # frozen: v1.32.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: df5a947a3af0dba56640e644c6b9316184749168  # frozen: v0.3.4
+    rev: bbae6c7d03f733058116f922c835a7fd500ce30a  # frozen: v0.3.10
     hooks:
       - id: rumdl
         args: ["--fix"]
       - id: rumdl-fmt
 
   - repo: https://github.com/owenlamont/ryl-pre-commit
-    rev: 28e47001bb1d516a8197b1f60ef6c526029ed9d5  # frozen: v0.29.0
+    rev: 912c178098b5f856c8e81ec2a5b6e3fdcf240a27  # frozen: v0.30.0
     hooks:
       - id: ryl-check
         args: ["--fix"]
