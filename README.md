@@ -13,6 +13,7 @@
 <details open>
 <summary>2026 年の記事</summary>
 
+- 2026-12-19 [ [:memo:](articles/2026-12-19_task.md) ] [task で便利な選択とループ](https://zenn.dev/raki/articles/2026-12-19_task)
 - 2026-12-18 [ [:memo:](articles/2026-12-18_arbitre.md) ] [jdx/jactionlint が jdx/arbitre になりまして](https://zenn.dev/raki/articles/2026-12-18_arbitre)
 - 2026-11-06 [ [:memo:](articles/2026-11-06_gh-secure.md) ] [GitHub のパブリックリポジトリをセキュアにする機能拡張](https://zenn.dev/raki/articles/2026-11-06_gh-secure)
 - 2026-10-31 [ [:memo:](articles/2026-10-31_mermaid_venn.md) ] [AIに mermaid でベン図を書かせてみせて](https://zenn.dev/raki/articles/2026-10-31_mermaid_venn)
